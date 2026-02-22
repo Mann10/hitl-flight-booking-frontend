@@ -75,6 +75,8 @@ app.add_middleware(
 - Responsive design for mobile and desktop
 - Loading states and error handling
 
+> ⚠️ **Important:** This is a demonstration/POC project. The booking functionality only returns a success string and does **not** perform actual payment processing or real flight reservations. No payment integration has been implemented.
+
 ## Project Structure
 
 ```
